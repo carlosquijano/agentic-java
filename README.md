@@ -1,4 +1,4 @@
-# minimal-java-agent
+# agentic-java
 ![Java](https://img.shields.io/badge/Java-21-blue)
 ![Coverage](https://img.shields.io/badge/coverage-100%25-brightgreen)
 
@@ -17,10 +17,10 @@ orchestrate AI requests with high performance and efficiency.
 ## Project Structure
 
 ```
-minimal-java-agent/
+agentic-java/
 ├── src/
 │   ├── main/
-│   │   ├── java/com/example/agent/
+│   │   ├── java/io/github/cq8080/agent
 │   │   │   ├── AgentApplication.java
 │   │   │   ├── controller/
 │   │   │   │   └── AgentController.java
@@ -32,7 +32,7 @@ minimal-java-agent/
 │   │       └── prompts/
 │   │           └── system.st
 │   └── test/
-│       └── java/com/example/agent/
+│       └── java/io/github/cq8080/agent
 │           ├── AgentApplicationTest.java
 │           ├── controller/
 │           │   └── AgentControllerTest.java
@@ -42,6 +42,7 @@ minimal-java-agent/
 │               └── ChatResponseTest.java
 ├── build.gradle
 ├── Dockerfile
+├── LICENSE
 └── README.md
 ```
 

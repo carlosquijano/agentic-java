@@ -1,4 +1,4 @@
-package com.example.agent.model;
+package io.github.cq8080.agentic.agent.model;
 
 public record ChatResponse(
     String instanceId,

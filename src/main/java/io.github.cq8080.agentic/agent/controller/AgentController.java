@@ -1,7 +1,7 @@
-package com.example.agent.controller;
+package io.github.cq8080.agentic.agent.controller;
 
-import com.example.agent.component.AgentInfoProvider;
-import com.example.agent.model.ChatResponse;
+import io.github.cq8080.agentic.agent.component.AgentInfoProvider;
+import io.github.cq8080.agentic.agent.model.ChatResponse;
 import org.springframework.ai.chat.client.ChatClient;
 import org.springframework.beans.factory.annotation.Value;
 import org.springframework.core.io.Resource;

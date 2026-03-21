@@ -1,4 +1,4 @@
-package com.example.agent.component;
+package io.github.cq8080.agentic.agent.component;
 
 import org.springframework.stereotype.Component;
 

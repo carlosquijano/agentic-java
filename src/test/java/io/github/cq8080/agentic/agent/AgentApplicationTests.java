@@ -1,7 +1,8 @@
-package com.example.agent;
+package io.github.cq8080.agentic.agent;
 
-import com.example.agent.component.AgentInfoProvider;
-import com.example.agent.controller.AgentController;
+import io.github.cq8080.agentic.agent.AgentApplication;
+import io.github.cq8080.agentic.agent.component.AgentInfoProvider;
+import io.github.cq8080.agentic.agent.controller.AgentController;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.test.context.SpringBootTest;

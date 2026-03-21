@@ -1,4 +1,4 @@
-package com.example.agent;
+package io.github.cq8080.agentic.agent;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
