@@ -20,7 +20,7 @@ orchestrate AI requests with high performance and efficiency.
 agentic-java/
 ├── src/
 │   ├── main/
-│   │   ├── java/io/github/cq8080/agent
+│   │   ├── java/io/github/cq8080/agentic/agent
 │   │   │   ├── AgentApplication.java
 │   │   │   ├── controller/
 │   │   │   │   └── AgentController.java
@@ -32,7 +32,7 @@ agentic-java/
 │   │       └── prompts/
 │   │           └── system.st
 │   └── test/
-│       └── java/io/github/cq8080/agent
+│       └── java/io/github/cq8080/agentic/agent
 │           ├── AgentApplicationTest.java
 │           ├── controller/
 │           │   └── AgentControllerTest.java
