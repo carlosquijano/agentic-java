@@ -50,11 +50,11 @@ Final polish of `README.md`:
 ---
 
 ## 4. Definition of Done
-- [ ] `./gradlew build` passes (no compilation errors from package renaming).
-- [ ] No directories or references to `com.example` remain.
-- [ ] `README.md` shows correct updated commands.
-- [ ] Messages persist in H2 and are retrievable via `conversationId`.
-- [ ] `docs/specs/SPEC-M2.md` approved and merged to main.
+- [x] `./gradlew build` passes (no compilation errors from package renaming).
+- [x] No directories or references to `com.example` remain.
+- [x] `README.md` shows correct updated commands.
+- [x] Messages persist in H2 and are retrievable via `conversationId`.
+- [x] `docs/specs/SPEC-M2.md` approved and merged to main.
 
 ---
 *SPEC-M2 · agentic-java · approved*
