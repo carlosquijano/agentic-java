@@ -1,7 +1,13 @@
 spring:
+  application:
+    name: agentic-java
+
+  # Java 21 Virtual Threads - The real power! ⚡
   threads:
     virtual:
       enabled: true
+
+  # AI Engine Configuration
   ai:
     ollama:
       base-url: ${OLLAMA_URL:http://localhost:11434}
@@ -11,6 +17,28 @@ spring:
       init:
         pull-model-strategy: when_missing
         timeout: 5m
+
+  # M2 - Persistence: Data stays in ./data/agentic.db 💾
+  datasource:
+    url: jdbc:h2:file:./data/agentic;DB_CLOSE_ON_EXIT=FALSE
+    driverClassName: org.h2.Driver
+    username: sa
+    password: password
+
+  h2:
+    console:
+      enabled: true
+      path: /h2-console
+
+  jpa:
+    database-platform: org.hibernate.dialect.H2Dialect
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+
 server:
   port: 8080
 
@@ -19,5 +47,13 @@ management:
     web:
       exposure:
         include: health,info
+
 agent:
   system-prompt-path: ${AGENT_SYSTEM_PROMPT_PATH:classpath:prompts/system.st}
+
+# Logging for Dev - See the bytes flowing! 🧐
+logging:
+  level:
+    root: INFO
+    io.github.cq8080.agentic: DEBUG
+    org.hibernate.SQL: DEBUG
